@@ -1,0 +1,45 @@
+:root {
+}
+
+
+
+.page {
+    display: grid;
+    grid-template-columns: 40% 1fr; /* 40% для картинки, остальное для контента */
+    grid-template-rows: 15% 1fr auto; /* navbar, info, footer */
+    grid-template-areas:
+    "image navbar"
+    "image info"
+    "image footer";
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+}
+
+
+
+.imageconteiner {
+    grid-area: image;
+    overflow: hidden;
+}
+
+.titleimage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+.infocontainer {
+    min-width: 100%;
+    width: 100%;
+}
+
+.navbar {
+    grid-area: navbar;
+
+}

@@ -1,0 +1,29 @@
+.container {
+    display: flex;
+    gap: 10px;
+    margin-right: 20px;
+    width: 10%;
+}
+
+.container:hover {
+    cursor: pointer;
+}
+
+.button {
+    margin: 5px;
+    width: 50px;
+    height: 60px;
+    font-size: 40px;
+    color: white;
+}
+
+.icon {
+    width: 46px;        /* Желаемая ширина */
+    height: 46px;       /* Желаемая высота */
+    object-fit: contain; /* Сохраняет пропорции */
+
+}
+
+.logo {
+
+}

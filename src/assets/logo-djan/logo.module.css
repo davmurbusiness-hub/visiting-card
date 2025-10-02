@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Great+Vibes&display=swap');
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.logo img {
+    width: 120px;        /* Желаемая ширина */
+    height: 120px;       /* Желаемая высота */
+    object-fit: contain; /* Сохраняет пропорции */
+
+}
+
+.textLogo{
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    color: white;
+}
